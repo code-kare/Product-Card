@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Portada";
+  src: url("./assets/fonts/Portada/PortadaARA-Regular.otf");
+}
+
+@theme{
+  /* Colors */
+  --color-bgColor: #F5F5F5;
+  --color-primaryColor: #121212;
+  --color-secondaryColor: #EFEFEF;
+
+  /* Fonts */
+  --font-primary: "Portada";
+  --font-secondary: "Roboto";
+}
+
+@layer components{
+  .dir-r{
+    direction: rtl;
+  }
+}
+
+
+
+
+
+
+
